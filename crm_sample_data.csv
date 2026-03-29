@@ -1,0 +1,7 @@
+company,stage,usage,tickets,engagement,churn
+Acme AI,Discovery,80,1,75,0
+TechNova,Proposal,70,2,60,0
+DataCloud,Negotiation,20,6,25,1
+FutureSoft,Discovery,30,5,40,1
+SmartAI,Closed Won,90,0,85,0
+NextGen,Proposal,50,3,55,0
